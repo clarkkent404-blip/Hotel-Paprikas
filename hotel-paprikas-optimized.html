@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preload" href="style.css" as="style">
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <title>Hotel Paprikas - Optimized</title>
+    <style>
+        /* Minified inline styles */
+        body{margin:0;padding:0;font-family:sans-serif;}
+        .fade-in{opacity:0;transition:opacity 0.5s ease;}
+        .fade-in.show{opacity:1;}
+        /* More styles... */
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="hamburger" aria-label="Toggle navigation" role="button" tabindex="0">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links" role="menu">
+                <li role="none"><a href="#" role="menuitem">Home</a></li>
+                <li role="none"><a href="#" role="menuitem">About</a></li>
+                <li role="none"><a href="#" role="menuitem">Services</a></li>
+                <li role="none"><a href="#" role="menuitem">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero fade-in">
+            <h1>Welcome to Hotel Paprikas</h1>
+            <p>Your comfort is our priority.</p>
+        </section>
+        <section class="stats fade-in">
+            <div class="stat fade-in" aria-label="Number of guests served">2000+ Guests</div>
+            <div class="stat fade-in" aria-label="Years of combined experience">35 Years Experience</div>
+        </section>
+        <section class="cards fade-in">
+            <div class="card fade-in" tabindex="0">
+                <img src="image.webp" alt="Beautiful room view" loading="lazy">
+                <h2>Cozy Rooms</h2>
+                <p>Description of cozy rooms.</p>
+            </div>
+            <div class="card fade-in" tabindex="0">
+                <img src="image.webp" alt="Modern amenities" loading="lazy">
+                <h2>Modern Amenities</h2>
+                <p>Description of modern amenities.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Hotel Paprikas. All rights reserved.</p>
+    </footer>
+    <script>
+        // Intersection Observer for fade-in on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                    observer.unobserve(entry.target);
+                }
+            });
+        });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
