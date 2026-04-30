@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Paprika</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Animation Styles */
+        .fade-in {
+            animation: fadeIn 1s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Accessibility Improvements */
+        .focusable:focus {
+            outline: 2px solid #ffcc00;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="fade-in">Welcome to Hotel Paprika</h1>
+        <nav>
+            <ul>
+                <li><a href="#about" class="focusable">About Us</a></li>
+                <li><a href="#services" class="focusable">Services</a></li>
+                <li><a href="#contact" class="focusable">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="about" class="fade-in">
+            <h2>About Us</h2>
+            <p>We provide the best services for your comfort and relaxation.</p>
+        </section>
+        <section id="services" class="fade-in">
+            <h2>Our Services</h2>
+            <ul>
+                <li>Free Wi-Fi</li>
+                <li>Room Service</li>
+                <li>Spa and Wellness Center</li>
+            </ul>
+        </section>
+        <section id="contact" class="fade-in">
+            <h2>Contact Us</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required class="focusable">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required class="focusable">
+                <input type="submit" value="Submit" class="focusable">
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Hotel Paprika. All rights reserved.</p>
+    </footer>
+</body>
+</html>
